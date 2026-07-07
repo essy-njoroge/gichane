@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio – Gichane Graphics | Kimbo, Ruiru</title>
+  <meta name="description" content="See our work — logos, banners, mugs, t-shirts, business cards and more from Gichane Graphics, Kimbo, Ruiru." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <style>
+    /* ── Portfolio filter tabs ── */
+    .filter-tabs {
+      display: flex; flex-wrap: wrap; gap: 10px;
+      justify-content: center; margin-bottom: 44px;
+    }
+    .filter-btn {
+      padding: 9px 20px;
+      background: var(--black-3);
+      border: 1px solid rgba(255,255,255,.1);
+      border-radius: 30px;
+      color: var(--gray-lt);
+      font-size: .84rem; font-weight: 500;
+      cursor: pointer; transition: var(--ease);
+    }
+    .filter-btn:hover,
+    .filter-btn.active {
+      background: var(--red);
+      border-color: var(--red);
+      color: var(--white);
+    }
+    /* ── Add photo instructions card ── */
+    .photo-tip {
+      background: var(--black-3);
+      border: 1px solid rgba(225,6,0,.25);
+      border-radius: var(--r);
+      padding: 28px 32px;
+      margin-bottom: 48px;
+      display: flex; align-items: flex-start; gap: 18px;
+    }
+    .photo-tip i { font-size: 1.6rem; color: var(--red); flex-shrink: 0; margin-top: 2px; }
+    .photo-tip h3 { font-size: .95rem; font-weight: 600; margin-bottom: 6px; }
+    .photo-tip p  { font-size: .85rem; color: var(--gray); line-height: 1.65; }
+    .photo-tip code {
+      background: var(--black-4); padding: 2px 7px;
+      border-radius: 4px; font-size: .82rem; color: var(--red);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ═══════════ HEADER ═══════════ -->
+  <header class="site-header">
+    <div class="topbar">
+      <div class="container">
+        <div class="topbar-left">
+          <span><i class="bi bi-envelope"></i><a href="mailto:gichanegraphics@gmail.com">gichanegraphics@gmail.com</a></span>
+          <span><i class="bi bi-telephone"></i><a href="tel:+254707322448">0707 322 448</a></span>
+        </div>
+        <div class="topbar-right">
+          <a href="https://instagram.com/gichanegraphics" target="_blank"><i class="bi bi-instagram"></i></a>
+          <a href="https://tiktok.com/@gichanegraphics"  target="_blank"><i class="bi bi-tiktok"></i></a>
+          <a href="https://facebook.com/GichaneGraphics" target="_blank"><i class="bi bi-facebook"></i></a>
+          <a href="https://wa.me/254707322448"           target="_blank"><i class="bi bi-whatsapp"></i></a>
+        </div>
+      </div>
+    </div>
+    <nav class="navbar">
+      <div class="container">
+        <a href="index.html" class="nav-logo">
+          <svg width="36" height="36" viewBox="0 0 100 100" fill="none"><polygon points="50,5 95,28 95,72 50,95 5,72 5,28" fill="#E10600" opacity=".15"/><polygon points="50,15 85,32 85,68 50,85 15,68 15,32" fill="none" stroke="#E10600" stroke-width="6"/><text x="50" y="63" text-anchor="middle" font-family="Arial Black" font-weight="900" font-size="42" fill="#E10600">G</text></svg>
+          Gichane <strong>Graphics</strong>
+        </a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="portfolio.html" class="active">Portfolio</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="quote.html">Get a Quote</a></li>
+        </ul>
+        <a href="quote.html" class="nav-cta"><i class="bi bi-whatsapp"></i> Get a Quote</a>
+        <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+      </div>
+    </nav>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="contact.html">Contact</a>
+      <a href="quote.html" class="mob-cta">Get a Quote</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ═══════════ PAGE HERO ═══════════ -->
+    <section class="page-hero">
+      <div class="container">
+        <p class="sec-eye">Our Work</p>
+        <h1>Port<span class="red">folio</span></h1>
+        <p>A look at what we've created for our clients — logos, prints, banners, apparel and more.</p>
+        <div class="breadcrumb">
+          <a href="index.html">Home</a>
+          <i class="bi bi-chevron-right"></i>
+          <span>Portfolio</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ PORTFOLIO ═══════════ -->
+    <section class="section portfolio-section">
+      <div class="container">
+
+        <!-- How to add photos tip -->
+        <div class="photo-tip reveal">
+          <i class="bi bi-info-circle"></i>
+          <div>
+            <h3>Adding Your Photos</h3>
+            <p>
+              Drop your work photos into <code>assets/images/portfolio/</code> and replace the
+              placeholder <code>&lt;div&gt;</code> blocks below with
+              <code>&lt;img src="assets/images/portfolio/your-photo.jpg" alt="description"&gt;</code>.
+              Each <code>.port-item</code> already has the hover overlay and lightbox built in.
+            </p>
+          </div>
+        </div>
+
+        <!-- Filter tabs -->
+        <div class="filter-tabs reveal">
+          <button class="filter-btn active" data-filter="all">All Work</button>
+          <button class="filter-btn" data-filter="logo">Logo &amp; Branding</button>
+          <button class="filter-btn" data-filter="print">Print</button>
+          <button class="filter-btn" data-filter="apparel">Apparel</button>
+          <button class="filter-btn" data-filter="cards">Cards &amp; Flyers</button>
+        </div>
+
+        <!-- Grid -->
+        <div class="port-grid" id="portGrid">
+
+          <!-- When you have real photos, replace port-placeholder div with:
+               <img src="assets/images/portfolio/mug-01.jpg" alt="Custom mug printing">
+               and remove port-item--empty class -->
+
+          <div class="port-item port-item--empty reveal" data-cat="print">
+            <div class="port-placeholder">
+              <i class="bi bi-cup-hot"></i>
+              <span>Mug Printing</span>
+            </div>
+            <div class="port-overlay"><i class="bi bi-zoom-in"></i><span>Mug Printing</span></div>
+          </div>
+
+          <div class="port-item port-item--empty reveal" data-cat="apparel">
+            <div class="port-placeholder">
+              <i class="bi bi-brush"></i>
+              <span>T-Shirt Printing</span>
+            </div>
+            <div class="port-overlay"><i class="bi bi-zoom-in"></i><span>T-Shirt Printing</span></div>
+          </div>
+
+          <div class="port-item port-item--empty reveal" data-cat="print">
+            <div class="port-placeholder">
+              <i class="bi bi-aspect-ratio"></i>
+              <span>Banner Printing</span>
+            </div>
+            <div class="port-overlay"><i class="bi bi-zoom-in"></i><span>Banner Printing</span></div>
+          </div>
+
+          <div class="port-item port-item--empty reveal" data-cat="logo">
+            <div class="port-placeholder">
+              <i class="bi bi-vector-pen"></i>
+              <span>Logo Design</span>
+            </div>
+            <div class="port-overlay"><i class="bi bi-zoom-in"></i><span>Logo Design</span></div>
+          </div>
+
+          <div class="port-item port-item--empty reveal" data-cat="cards">
+            <div class="port-placeholder">
+              <i class="bi bi-card-text"></i>
+              <span>Business Cards</span>
+            </div>
+            <div class="port-overlay"><i class="bi bi-zoom-in"></i><span>Business Cards</span></div>
+          </div>
+
+          <div class="port-item port-item--empty reveal" data-cat="print">
+            <div class="port-placeholder">
+              <i class="bi bi-file-earmark-image"></i>
+              <span>Poster Design</span>
+            </div>
+            <div class="port-overlay"><i class="bi bi-zoom-in"></i><span>Poster Design</span></div>
+          </div>
+
+          <div class="port-item port-item--empty reveal" data-cat="logo">
+            <div class="port-placeholder">
+              <i class="bi bi-bezier2"></i>
+              <span>Vector Artwork</span>
+            </div>
+            <div class="port-overlay"><i class="bi bi-zoom-in"></i><span>Vector Artwork</span></div>
+          </div>
+
+          <div class="port-item port-item--empty reveal" data-cat="cards">
+            <div class="port-placeholder">
+              <i class="bi bi-newspaper"></i>
+              <span>Flyer Design</span>
+            </div>
+            <div class="port-overlay"><i class="bi bi-zoom-in"></i><span>Flyer Design</span></div>
+          </div>
+
+          <div class="port-item port-item--empty reveal" data-cat="logo">
+            <div class="port-placeholder">
+              <i class="bi bi-shop-window"></i>
+              <span>Signage &amp; Branding</span>
+            </div>
+            <div class="port-overlay"><i class="bi bi-zoom-in"></i><span>Signage &amp; Branding</span></div>
+          </div>
+
+        </div>
+
+        <!-- Instagram CTA -->
+        <div class="port-cta reveal">
+          <p>See our latest work on Instagram &amp; TikTok</p>
+          <div style="display:flex; gap:12px; justify-content:center; flex-wrap:wrap;">
+            <a href="https://instagram.com/gichanegraphics" class="btn btn-outline-red" target="_blank">
+              <i class="bi bi-instagram"></i> @gichanegraphics
+            </a>
+            <a href="https://tiktok.com/@gichanegraphics" class="btn btn-outline" target="_blank">
+              <i class="bi bi-tiktok"></i> @gichanegraphics
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ═══════════ CTA BAND ═══════════ -->
+    <section class="cta-band">
+      <div class="container">
+        <h2>Like what you see?</h2>
+        <p>Let's create something great for your business. Get in touch today.</p>
+        <div class="cta-band-btns">
+          <a href="https://wa.me/254707322448" class="btn btn-white" target="_blank"><i class="bi bi-whatsapp"></i> Order via WhatsApp</a>
+          <a href="quote.html" class="btn btn-white-outline">Get a Free Quote</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-about">
+          <div class="footer-brand">
+            <svg width="30" height="30" viewBox="0 0 100 100" fill="none"><polygon points="50,15 85,32 85,68 50,85 15,68 15,32" fill="none" stroke="#E10600" stroke-width="6"/><text x="50" y="63" text-anchor="middle" font-family="Arial Black" font-weight="900" font-size="42" fill="#E10600">G</text></svg>
+            <span class="footer-brand-name">Gichane <strong>Graphics</strong></span>
+          </div>
+          <p>Creative designs &amp; quality printing in Kimbo, Ruiru. Elevate your brand with us.</p>
+          <div class="footer-soc">
+            <a href="https://instagram.com/gichanegraphics" target="_blank"><i class="bi bi-instagram"></i></a>
+            <a href="https://tiktok.com/@gichanegraphics"  target="_blank"><i class="bi bi-tiktok"></i></a>
+            <a href="https://facebook.com/GichaneGraphics" target="_blank"><i class="bi bi-facebook"></i></a>
+            <a href="https://wa.me/254707322448"           target="_blank"><i class="bi bi-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="quote.html">Get a Quote</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Our Services</h4>
+          <ul>
+            <li><a href="services.html">Logo Design</a></li>
+            <li><a href="services.html">Banner Printing</a></li>
+            <li><a href="services.html">T-Shirt Printing</a></li>
+            <li><a href="services.html">Mug Printing</a></li>
+            <li><a href="services.html">Business Cards</a></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-contact-col">
+          <h4>Contact Us</h4>
+          <p><i class="bi bi-geo-alt"></i> Kimbo, Ruiru — Near Lopha Stage</p>
+          <p><i class="bi bi-telephone"></i><a href="tel:+254707322448">0707 322 448</a></p>
+          <p><i class="bi bi-telephone"></i><a href="tel:+254789655555">0789 655 555</a></p>
+          <p><i class="bi bi-envelope"></i><a href="mailto:gichanegraphics@gmail.com">gichanegraphics@gmail.com</a></p>
+          <p><i class="bi bi-clock"></i> Mon–Sat: 8:00 AM – 7:00 PM</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 <strong>Gichane Graphics</strong>. All Rights Reserved.</p>
+      <p>Kimbo, Ruiru · <em>Elevate Your Brand</em></p>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/254707322448" class="wa-float" target="_blank" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+  <button class="scroll-top-btn" id="scrollTop" aria-label="Scroll to top"><i class="bi bi-arrow-up-short"></i></button>
+  <script src="assets/js/script.js"></script>
+  <script>
+    // Portfolio filter
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const portItems  = document.querySelectorAll('#portGrid .port-item');
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+        portItems.forEach(item => {
+          const show = filter === 'all' || item.dataset.cat === filter;
+          item.style.display = show ? '' : 'none';
+        });
+      });
+    });
+  </script>
+</body>
+</html>
